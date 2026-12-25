@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Ремонтная мастерская",
+    "slug": "repair-workshop-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {"package": "ru.repairworkshop.mobile"},
+    "ios": {"bundleIdentifier": "ru.repairworkshop.mobile", "supportsTablet": true},
+    "web": {"bundler": "metro"}
+  }
+}

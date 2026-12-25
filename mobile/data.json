@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "clientName": "Иванов Иван",
+    "device": "Ноутбук ASUS",
+    "category": "Ноутбуки",
+    "fault": "Не работает клавиатура",
+    "price": 2000,
+    "status": "В ремонте",
+    "completed": false
+  },
+  {
+    "id": 2,
+    "clientName": "Петрова Анна",
+    "device": "Смартфон Samsung",
+    "category": "Смартфоны",
+    "fault": "Повреждён экран",
+    "price": 3500,
+    "status": "Готов",
+    "completed": true
+  },
+  {
+    "id": 3,
+    "clientName": "Смирнов Павел",
+    "device": "Ноутбук Lenovo",
+    "category": "Ноутбуки",
+    "fault": "Сильно нагревается",
+    "price": 500,
+    "status": "Принят",
+    "completed": false
+  },
+  {
+    "id": 4,
+    "clientName": "Орлова Мария",
+    "device": "Смартфон iPhone 13",
+    "category": "Смартфоны",
+    "fault": "Не заряжается",
+    "price": 4500,
+    "status": "Принят",
+    "completed": false
+  },
+  {
+    "id": 5,
+    "clientName": "Кузнецов Алексей",
+    "device": "Ноутбук Acer Aspire",
+    "category": "Ноутбуки",
+    "fault": "Не включается",
+    "price": 1800,
+    "status": "Диагностика",
+    "completed": false
+  },
+  {
+    "id": 6,
+    "clientName": "Волкова Елена",
+    "device": "Компьютер Dell OptiPlex",
+    "category": "Компьютеры",
+    "fault": "Замена блока питания",
+    "price": 2400,
+    "status": "Готов",
+    "completed": true
+  },
+  {
+    "id": 7,
+    "clientName": "Соколова Ольга",
+    "device": "Планшет iPad Air",
+    "category": "Планшеты",
+    "fault": "Повреждён разъём",
+    "price": 3200,
+    "status": "В ремонте",
+    "completed": false
+  },
+  {
+    "id": 8,
+    "clientName": "Михайлов Артём",
+    "device": "Ноутбук HP Pavilion",
+    "category": "Ноутбуки",
+    "fault": "Замена матрицы",
+    "price": 7000,
+    "status": "Выдан",
+    "completed": true
+  },
+  {
+    "id": 9,
+    "clientName": "Фёдорова Ирина",
+    "device": "Планшет Samsung Galaxy Tab",
+    "category": "Планшеты",
+    "fault": "Не работает сенсор",
+    "price": 1200,
+    "status": "Согласование",
+    "completed": false
+  },
+  {
+    "id": 10,
+    "clientName": "Васильев Максим",
+    "device": "Смартфон Xiaomi Redmi",
+    "category": "Смартфоны",
+    "fault": "Замена аккумулятора",
+    "price": 2700,
+    "status": "Выдан",
+    "completed": true
+  },
+  {
+    "id": 11,
+    "clientName": "Павлова Дарья",
+    "device": "Компьютер Lenovo ThinkCentre",
+    "category": "Компьютеры",
+    "fault": "Не запускается система",
+    "price": 900,
+    "status": "Отменён",
+    "completed": false
+  },
+  {
+    "id": 12,
+    "clientName": "Новиков Сергей",
+    "device": "Компьютер ASUS ExpertCenter D7 с дополнительным накопителем",
+    "category": "Компьютеры",
+    "fault": "Установка и настройка SSD",
+    "price": 3000,
+    "status": "В ремонте",
+    "completed": false
+  }
+]
