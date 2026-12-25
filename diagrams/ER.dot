@@ -1,0 +1,8 @@
+digraph G { rankdir=LR; graph [bgcolor="white",fontname="DejaVu Sans",pad="0.15"]; node [fontname="DejaVu Sans",fontsize=12,shape=box]; edge [fontname="DejaVu Sans",fontsize=11];
+clients [shape=record,label="clients (Клиенты)|PK client_id|full_name|phone|email"];
+masters [shape=record,label="masters (Мастера)|PK master_id|full_name|specialization|phone"];
+services [shape=record,label="services (Услуги)|PK service_id|name|description|price"];
+orders [shape=record,label="orders (Заказы)|PK order_id|FK client_id|FK master_id (NULL)|device|fault|received_date|due_date|status"];
+order_services [shape=record,label="order_services (Состав заказа)|PK id|FK order_id|FK service_id|quantity|unit_price|UNIQUE(order_id, service_id)"];
+users [shape=record,label="users (Пользователи)|PK user_id|UNIQUE login|password_hash|role"];
+clients -> orders [label="1 : N"]; masters -> orders [label="0..1 : N"]; orders -> order_services [label="1 : N"]; services -> order_services [label="1 : N"]; }
